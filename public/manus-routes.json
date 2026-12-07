@@ -1,0 +1,32 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Litbuy Spreadsheet Best"
+    },
+    {
+      "path": "/guides/carry-shape",
+      "title": "Choosing a carry shape"
+    },
+    {
+      "path": "/guides/layers-with-tradeoffs",
+      "title": "Layers and trade-offs"
+    },
+    {
+      "path": "/guides/when-to-walk-away",
+      "title": "When to walk away"
+    },
+    {
+      "path": "/our-method",
+      "title": "How we compare"
+    },
+    {
+      "path": "/about",
+      "title": "About"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy"
+    }
+  ]
+}
