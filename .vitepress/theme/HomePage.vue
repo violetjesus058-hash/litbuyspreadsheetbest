@@ -13,16 +13,15 @@ import { categories, discord } from "./catalog-data.js";
           DECISION EDIT / 2027
         </p>
         <h1 id="home-title">
-          <span class="hero-site-name">Litbuy Spreadsheet Best</span>Find your
-          kind<br />of <em>better.</em>
+          Litbuy <span class="hero-title-subject">Spreadsheet <em>Best</em></span>
         </h1>
         <p class="hero-deck">
-          Not everything needs to be the best.<br />It needs to be right for
-          your day.
+          Sneakers, hoodies &amp; bags.<br />Find the right fit for your everyday.
         </p>
         <p class="hero-explanation">
-          Compare everyday product directions by what matters to you. See the
-          trade-offs, rule out the wrong fit, then explore the Litbuy catalog.
+          Explore Litbuy spreadsheet finds for sneakers, hoodies, jackets and
+          bags. Compare everyday options by your priorities, see the trade-offs,
+          then browse the category that fits your needs.
         </p>
         <div class="hero-actions">
           <a class="button button-dark" href="#compare"

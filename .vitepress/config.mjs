@@ -5,7 +5,7 @@ const routePath = (relative) =>
     ? "/"
     : "/" + relative.replace(/(?:\/index)?\.md$/, "").replace(/\/$/, "");
 export default defineConfig({
-  title: "Litbuy Spreadsheet Best 2027 — Compare Your Options",
+  title: "Litbuy Spreadsheet Best 2027 — Sneakers, Hoodies & Bags",
   titleTemplate: false,
   description,
   lang: "en",
@@ -40,7 +40,7 @@ export default defineConfig({
       {
         name: "keywords",
         content:
-          "Litbuy Spreadsheet Best, Litbuy finds, product comparison, everyday carry, clothing trade-offs",
+          "Litbuy Spreadsheet Best, Litbuy spreadsheet 2027, Litbuy sneakers, Litbuy hoodies, Litbuy bags, Litbuy jackets",
       },
     ],
     ["meta", { property: "og:site_name", content: siteName }],

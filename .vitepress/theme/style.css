@@ -260,14 +260,12 @@ p {
   line-height: 1.04;
   font-weight: 700;
 }
-.hero-site-name {
+.hero-title-subject {
   display: block;
-  font-family: var(--font-body);
-  font-weight: 600;
-  font-size: 15px;
-  letter-spacing: 0.015em;
-  line-height: 1.5;
-  margin-bottom: 18px;
+  font-size: 0.67em;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+  margin-top: 8px;
 }
 .hero h1 em {
   font-style: normal;
@@ -1061,10 +1059,6 @@ p {
   .hero h1 {
     font-size: 52px;
     letter-spacing: -0.065em;
-  }
-  .hero-site-name {
-    font-size: 13px;
-    margin-bottom: 14px;
   }
   .hero-deck {
     font-size: 19px;

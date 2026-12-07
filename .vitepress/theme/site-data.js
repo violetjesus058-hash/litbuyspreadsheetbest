@@ -1,7 +1,7 @@
 export const domain = "https://litbuyspreadsheetbest.com";
 export const siteName = "Litbuy Spreadsheet Best";
 export const description =
-  "Compare Litbuy product directions by everyday use, personal priorities and deal-breakers. An independent guide to choices, trade-offs and what to check next.";
+  "Explore Litbuy Spreadsheet Best 2027 for sneakers, hoodies, jackets and bags. Compare everyday options by use, priorities and trade-offs before browsing.";
 export const guides = [
   {
     path: "/guides/carry-shape",

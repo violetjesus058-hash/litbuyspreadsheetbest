@@ -323,7 +323,7 @@ def content_checks(doc, route, source):
     for level in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6'):
         require(all(normalized(h.text()) for h in doc.all(level)), f'{route}: empty {level}')
     if route == '/':
-        require(SITE_NAME in normalized(h1.text()), 'Homepage H1 must identify this site')
+        require(SITE_NAME == normalized(h1.text()), 'Homepage H1 must prominently identify the full repository-related site name')
         workbench = one_class(doc, 'compare-workbench')
         options = [n for n in workbench.walk() if n.has_class('comparison-option')]
         require(len(options) == 3, 'Initial HTML must contain three comparison archetypes')
@@ -364,7 +364,7 @@ def metadata_checks(project):
         require(all('noindex' not in (n.attrs.get('content') or '').lower() for n in doc.all('meta') if (n.attrs.get('name') or '').lower() in {'robots', 'googlebot'}), f'{route}: content is noindex')
     for key, values in unique.items():
         require(len(set(values)) == len(ROUTES), f'Per-page {key} values must be unique')
-    require(unique['title'][0] == SITE_NAME + ' 2027 — Compare Your Options', 'Wrong homepage title')
+    require(unique['title'][0] == SITE_NAME + ' 2027 — Sneakers, Hoodies & Bags', 'Wrong repository-related long-tail homepage title')
 
 
 def schema_objects(doc):
