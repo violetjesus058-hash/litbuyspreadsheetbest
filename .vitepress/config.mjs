@@ -86,6 +86,15 @@ export default defineConfig({
       ["meta", { name: "twitter:title", content: title }],
       ["meta", { name: "twitter:description", content: desc }],
     ];
+    if (path === "/") {
+      head.push([
+        "meta",
+        {
+          name: "google-site-verification",
+          content: "7imFO-on8eCrUG9YMhcn65hofmyBzAoHaMfzRjOXJRM",
+        },
+      ]);
+    }
     const schema =
       path === "/"
         ? {
